@@ -18,7 +18,7 @@ A Python-based quantitative analysis and arbitrage monitoring toolkit for crypto
 - Outputs net profit/loss after fees and a clear arbitrage signal.
 
 ### 3. Perpetual Funding Rate Monitor (`funding_rate_monitor.py`)
-- Queries public funding-rate data for major perpetual swaps via OKX API.
+- Queries public funding-rate data for major perpetual swaps via Binance API.
 - Calculates annualized funding yields based on settlement intervals.
 - Flags high positive/negative funding rates for potential delta-neutral arbitrage.
 
