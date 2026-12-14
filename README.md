@@ -26,7 +26,7 @@ A Python-based quantitative analysis and arbitrage monitoring toolkit for crypto
 - **Language**: Python 3
 - **Libraries**: `requests`, `pandas`, `matplotlib`, `sqlite3`, `urllib3`
 - **Database**: SQLite
-- **APIs**: Binance Public Data API, OKX Public API
+- **APIs**: Binance Public Data API, Binance Public API
 
 ## Project Structure
 ```text
