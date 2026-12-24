@@ -2,6 +2,22 @@
 
 A Python-based quantitative analysis and arbitrage monitoring toolkit for cryptocurrency markets. The project fetches real-time market data from public exchange APIs, processes and stores data with Pandas and SQLite, visualizes price trends, and scans for triangular and funding-rate arbitrage opportunities.
 
+## Open-Source vs. Newx Labs Pro Agent Desks
+
+**Free and open-source in this repo:** all three scripts. The BTC/ETH 30-day price pipeline with SQLite storage and dual-axis chart, the triangular arbitrage scanner, and the full-market OKX perpetual funding-rate monitor. No account or purchase is needed to use any of it.
+
+**What the paid Pro Agent Desks add** are packaged agent skills (`SKILL.md`, reference playbooks, zero-dependency Python scripts and sample briefs) for Claude Code, Cursor and Grok Bot:
+
+- **Crypto Perp & Funding Alpha Desk Pro** builds on the same funding-rate monitoring idea and adds a cross-exchange view (Hyperliquid, OKX and Bybit), funding normalized across 1h/4h/8h intervals, ranked delta-neutral carry spreads with fee breakeven, open-interest and crowding regime reads, a position-sizing and liquidation-buffer calculator, desk-brief templates and scheduled alert templates.
+- **US Earnings & SEC 10-K/10-Q Research Desk Pro** covers US equities: five years of SEC EDGAR XBRL financials plus the latest 10-Q, a 5-year DCF with sensitivity matrix, peer comparison, accounting red-flag screens and six research commands for agents.
+
+**Newx Labs Pro Agent Desks** (one-time purchase, instant zip download, for Claude Code, Cursor and Grok Bot):
+
+- [Crypto Perp & Funding Alpha Desk Pro](https://newxlabs.gumroad.com/l/crypto-perp-desk-pro) - $29
+- [US Earnings & SEC 10-K/10-Q Research Desk Pro](https://newxlabs.gumroad.com/l/us-earnings-sec-desk-pro) - $29
+- [Newx Labs Research Bundle](https://newxlabs.gumroad.com/l/research-bundle) (both desks) - $69
+- Website, plus direct USDC/USDT checkout: [newxlabs.com](https://newxlabs.com)
+
 ## Features
 
 ### 1. Dual-Asset Price Comparison (`main.py`)
